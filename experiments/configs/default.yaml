@@ -4,7 +4,7 @@ generation:
   max_new_tokens: 512
   temperature: 0.0
 
-splitter: llm            # none | llm | joint
+splitter: none           # none | llm | joint  (llm splitter lands with the experiments)
 nlu:
   prompting: few_shot    # zero_shot | few_shot | two_stage
   k_shots: 3

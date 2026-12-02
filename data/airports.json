@@ -1,0 +1,480 @@
+[
+ {
+  "iata": "MXP",
+  "name": "Milan Malpensa Airport",
+  "city": "Milan",
+  "country": "Italy",
+  "lat": 45.63,
+  "lon": 8.723,
+  "tz": "Europe/Rome",
+  "aliases": [
+   "milan",
+   "milano",
+   "malpensa"
+  ]
+ },
+ {
+  "iata": "LIN",
+  "name": "Milan Linate Airport",
+  "city": "Milan",
+  "country": "Italy",
+  "lat": 45.445,
+  "lon": 9.277,
+  "tz": "Europe/Rome",
+  "aliases": [
+   "milan",
+   "milano",
+   "linate"
+  ]
+ },
+ {
+  "iata": "VRN",
+  "name": "Verona Villafranca Airport",
+  "city": "Verona",
+  "country": "Italy",
+  "lat": 45.396,
+  "lon": 10.888,
+  "tz": "Europe/Rome",
+  "aliases": [
+   "verona",
+   "villafranca",
+   "trento"
+  ]
+ },
+ {
+  "iata": "VCE",
+  "name": "Venice Marco Polo Airport",
+  "city": "Venice",
+  "country": "Italy",
+  "lat": 45.505,
+  "lon": 12.352,
+  "tz": "Europe/Rome",
+  "aliases": [
+   "venice",
+   "venezia",
+   "marco polo"
+  ]
+ },
+ {
+  "iata": "FCO",
+  "name": "Rome Fiumicino Airport",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.8,
+  "lon": 12.239,
+  "tz": "Europe/Rome",
+  "aliases": [
+   "rome",
+   "roma",
+   "fiumicino"
+  ]
+ },
+ {
+  "iata": "NAP",
+  "name": "Naples International Airport",
+  "city": "Naples",
+  "country": "Italy",
+  "lat": 40.886,
+  "lon": 14.291,
+  "tz": "Europe/Rome",
+  "aliases": [
+   "naples",
+   "napoli"
+  ]
+ },
+ {
+  "iata": "ZRH",
+  "name": "Zurich Airport",
+  "city": "Zurich",
+  "country": "Switzerland",
+  "lat": 47.458,
+  "lon": 8.555,
+  "tz": "Europe/Zurich",
+  "aliases": [
+   "zurich",
+   "zürich",
+   "zuerich",
+   "kloten"
+  ]
+ },
+ {
+  "iata": "GVA",
+  "name": "Geneva Airport",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.238,
+  "lon": 6.109,
+  "tz": "Europe/Zurich",
+  "aliases": [
+   "geneva",
+   "genève",
+   "geneve",
+   "genf"
+  ]
+ },
+ {
+  "iata": "MUC",
+  "name": "Munich Airport",
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.354,
+  "lon": 11.786,
+  "tz": "Europe/Berlin",
+  "aliases": [
+   "munich",
+   "münchen",
+   "muenchen"
+  ]
+ },
+ {
+  "iata": "FRA",
+  "name": "Frankfurt Airport",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "lat": 50.037,
+  "lon": 8.562,
+  "tz": "Europe/Berlin",
+  "aliases": [
+   "frankfurt"
+  ]
+ },
+ {
+  "iata": "BER",
+  "name": "Berlin Brandenburg Airport",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.366,
+  "lon": 13.503,
+  "tz": "Europe/Berlin",
+  "aliases": [
+   "berlin"
+  ]
+ },
+ {
+  "iata": "VIE",
+  "name": "Vienna International Airport",
+  "city": "Vienna",
+  "country": "Austria",
+  "lat": 48.11,
+  "lon": 16.57,
+  "tz": "Europe/Vienna",
+  "aliases": [
+   "vienna",
+   "wien"
+  ]
+ },
+ {
+  "iata": "CDG",
+  "name": "Paris Charles de Gaulle Airport",
+  "city": "Paris",
+  "country": "France",
+  "lat": 49.01,
+  "lon": 2.548,
+  "tz": "Europe/Paris",
+  "aliases": [
+   "paris",
+   "charles de gaulle",
+   "roissy"
+  ]
+ },
+ {
+  "iata": "ORY",
+  "name": "Paris Orly Airport",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.723,
+  "lon": 2.379,
+  "tz": "Europe/Paris",
+  "aliases": [
+   "paris",
+   "orly"
+  ]
+ },
+ {
+  "iata": "LHR",
+  "name": "London Heathrow Airport",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.47,
+  "lon": -0.454,
+  "tz": "Europe/London",
+  "aliases": [
+   "london",
+   "heathrow"
+  ]
+ },
+ {
+  "iata": "LGW",
+  "name": "London Gatwick Airport",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.148,
+  "lon": -0.19,
+  "tz": "Europe/London",
+  "aliases": [
+   "london",
+   "gatwick"
+  ]
+ },
+ {
+  "iata": "AMS",
+  "name": "Amsterdam Schiphol Airport",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "lat": 52.31,
+  "lon": 4.768,
+  "tz": "Europe/Amsterdam",
+  "aliases": [
+   "amsterdam",
+   "schiphol"
+  ]
+ },
+ {
+  "iata": "BRU",
+  "name": "Brussels Airport",
+  "city": "Brussels",
+  "country": "Belgium",
+  "lat": 50.901,
+  "lon": 4.484,
+  "tz": "Europe/Brussels",
+  "aliases": [
+   "brussels",
+   "bruxelles",
+   "brussel"
+  ]
+ },
+ {
+  "iata": "MAD",
+  "name": "Madrid Barajas Airport",
+  "city": "Madrid",
+  "country": "Spain",
+  "lat": 40.472,
+  "lon": -3.561,
+  "tz": "Europe/Madrid",
+  "aliases": [
+   "madrid",
+   "barajas"
+  ]
+ },
+ {
+  "iata": "BCN",
+  "name": "Barcelona El Prat Airport",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.297,
+  "lon": 2.078,
+  "tz": "Europe/Madrid",
+  "aliases": [
+   "barcelona",
+   "el prat"
+  ]
+ },
+ {
+  "iata": "LIS",
+  "name": "Lisbon Humberto Delgado Airport",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "lat": 38.774,
+  "lon": -9.134,
+  "tz": "Europe/Lisbon",
+  "aliases": [
+   "lisbon",
+   "lisboa"
+  ]
+ },
+ {
+  "iata": "DUB",
+  "name": "Dublin Airport",
+  "city": "Dublin",
+  "country": "Ireland",
+  "lat": 53.421,
+  "lon": -6.27,
+  "tz": "Europe/Dublin",
+  "aliases": [
+   "dublin"
+  ]
+ },
+ {
+  "iata": "CPH",
+  "name": "Copenhagen Airport",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "lat": 55.618,
+  "lon": 12.656,
+  "tz": "Europe/Copenhagen",
+  "aliases": [
+   "copenhagen",
+   "københavn",
+   "kastrup"
+  ]
+ },
+ {
+  "iata": "ARN",
+  "name": "Stockholm Arlanda Airport",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "lat": 59.652,
+  "lon": 17.919,
+  "tz": "Europe/Stockholm",
+  "aliases": [
+   "stockholm",
+   "arlanda"
+  ]
+ },
+ {
+  "iata": "OSL",
+  "name": "Oslo Gardermoen Airport",
+  "city": "Oslo",
+  "country": "Norway",
+  "lat": 60.194,
+  "lon": 11.1,
+  "tz": "Europe/Oslo",
+  "aliases": [
+   "oslo",
+   "gardermoen"
+  ]
+ },
+ {
+  "iata": "HEL",
+  "name": "Helsinki Airport",
+  "city": "Helsinki",
+  "country": "Finland",
+  "lat": 60.317,
+  "lon": 24.963,
+  "tz": "Europe/Helsinki",
+  "aliases": [
+   "helsinki"
+  ]
+ },
+ {
+  "iata": "ATH",
+  "name": "Athens International Airport",
+  "city": "Athens",
+  "country": "Greece",
+  "lat": 37.936,
+  "lon": 23.947,
+  "tz": "Europe/Athens",
+  "aliases": [
+   "athens",
+   "athina"
+  ]
+ },
+ {
+  "iata": "IST",
+  "name": "Istanbul Airport",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "lat": 41.262,
+  "lon": 28.742,
+  "tz": "Europe/Istanbul",
+  "aliases": [
+   "istanbul"
+  ]
+ },
+ {
+  "iata": "PRG",
+  "name": "Prague Václav Havel Airport",
+  "city": "Prague",
+  "country": "Czechia",
+  "lat": 50.101,
+  "lon": 14.26,
+  "tz": "Europe/Prague",
+  "aliases": [
+   "prague",
+   "praha"
+  ]
+ },
+ {
+  "iata": "WAW",
+  "name": "Warsaw Chopin Airport",
+  "city": "Warsaw",
+  "country": "Poland",
+  "lat": 52.166,
+  "lon": 20.967,
+  "tz": "Europe/Warsaw",
+  "aliases": [
+   "warsaw",
+   "warszawa"
+  ]
+ },
+ {
+  "iata": "JFK",
+  "name": "New York John F. Kennedy Airport",
+  "city": "New York",
+  "country": "United States",
+  "lat": 40.64,
+  "lon": -73.779,
+  "tz": "America/New_York",
+  "aliases": [
+   "new york",
+   "nyc",
+   "jfk",
+   "kennedy"
+  ]
+ },
+ {
+  "iata": "SFO",
+  "name": "San Francisco International Airport",
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.619,
+  "lon": -122.375,
+  "tz": "America/Los_Angeles",
+  "aliases": [
+   "san francisco",
+   "sf",
+   "bay area"
+  ]
+ },
+ {
+  "iata": "DXB",
+  "name": "Dubai International Airport",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "lat": 25.253,
+  "lon": 55.365,
+  "tz": "Asia/Dubai",
+  "aliases": [
+   "dubai"
+  ]
+ },
+ {
+  "iata": "SIN",
+  "name": "Singapore Changi Airport",
+  "city": "Singapore",
+  "country": "Singapore",
+  "lat": 1.364,
+  "lon": 103.991,
+  "tz": "Asia/Singapore",
+  "aliases": [
+   "singapore",
+   "changi"
+  ]
+ },
+ {
+  "iata": "NRT",
+  "name": "Tokyo Narita Airport",
+  "city": "Tokyo",
+  "country": "Japan",
+  "lat": 35.772,
+  "lon": 140.393,
+  "tz": "Asia/Tokyo",
+  "aliases": [
+   "tokyo",
+   "narita"
+  ]
+ },
+ {
+  "iata": "HND",
+  "name": "Tokyo Haneda Airport",
+  "city": "Tokyo",
+  "country": "Japan",
+  "lat": 35.549,
+  "lon": 139.78,
+  "tz": "Asia/Tokyo",
+  "aliases": [
+   "tokyo",
+   "haneda"
+  ]
+ }
+]

@@ -41,6 +41,11 @@ class DialogueState:
     pending_confirmation: str | None = None  # intent awaiting affirm/deny
     queued_intents: list[dict[str, Any]] = field(default_factory=list)  # multi-intent backlog
     last_results: Any = None  # most recent tool output, e.g. flight options
+    last_user_act: str | None = None  # intent of the latest user turn, incl. affirm/deny/greeting
+    slot_errors: dict[str, str] = field(default_factory=dict)  # slot -> reason, e.g. "past_date"
+    candidates: dict[str, list[str]] = field(default_factory=dict)  # ambiguous slot -> options
+    raw_values: dict[str, Any] = field(default_factory=dict)  # what the user actually said
+    last_booking_ref: str | None = None
 
     def missing_slots(self) -> list[str]:
         if not self.intent:

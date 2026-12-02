@@ -62,6 +62,7 @@ class LLM:
     model_name: str = DEFAULT_MODEL
     device: str | None = None
     cache: GenerationCache | None = field(default_factory=GenerationCache)
+    default_config: GenerationConfig = field(default_factory=GenerationConfig)
 
     def __post_init__(self) -> None:
         self._model = None
@@ -81,7 +82,7 @@ class LLM:
 
     def chat(self, messages: list[dict[str, str]], config: GenerationConfig | None = None) -> str:
         """Generate a reply for a list of chat messages (system/user/assistant)."""
-        config = config or GenerationConfig()
+        config = config or self.default_config
         params = config.as_kwargs()
         key = GenerationCache.key(self.model_name, messages, params)
         if self.cache and (hit := self.cache.get(key)) is not None:

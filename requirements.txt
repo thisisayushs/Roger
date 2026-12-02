@@ -5,7 +5,6 @@ accelerate==1.10.1
 huggingface_hub[cli]
 # Project
 pyyaml
-gradio
 dateparser
 rank-bm25
 sentence-transformers
