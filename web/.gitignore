@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# The root Python .gitignore ignores every lib/ folder; this one is source
+!src/lib/
