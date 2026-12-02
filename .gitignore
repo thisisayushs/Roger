@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+.cache/
+*.sqlite
+experiments/results/
+.DS_Store
