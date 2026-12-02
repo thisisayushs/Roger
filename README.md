@@ -1,12 +1,12 @@
 # Roger
 
-A task-oriented dialogue system for the Human-Machine Dialogue course (University of Trento), built on the concepts in the [HMD-Lab notebooks](https://github.com/Simone-Alghisi/HMD-Lab/tree/master/notebooks).
+Roger is a flight assistant: a task-oriented dialogue system built for the Human-Machine Dialogue course (University of Trento) on the concepts in the [HMD-Lab notebooks](https://github.com/Simone-Alghisi/HMD-Lab/tree/master/notebooks).
 
-Users can:
+With Roger, users can:
 
 1. Find and book flights
 2. Modify or cancel their bookings
-3. Ask questions about their own travel history ("How many new cities did I visit last year?")
+3. Ask questions about their own flight history ("How many new cities did I visit last year?")
 4. Ask about airports ("Where's the Lindt boutique at Zurich Airport?")
 5. Get a sleep schedule for the days before a trip to reduce jet-lag
 
