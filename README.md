@@ -25,8 +25,9 @@ Each component has several variants, chosen in `experiments/configs/*.yaml`, and
 ## Layout
 
 ```
-app/          web UI (Gradio) with a per-turn debug panel
+app/          HTTP API the web UI talks to
 core/         llm wrapper, dialogue state, nlu/ dst/ dm/ nlg/ tools/
+web/          web UI (React, TypeScript, Tailwind), see web/README.md
 baselines/    end-to-end prompt and smolagents agents
 data/         mock databases, airport guides, test sets
 eval/         metrics, runners, user simulator
@@ -41,4 +42,12 @@ conda create -n hmd python=3.11
 conda activate hmd
 pip install -r requirements.txt
 hf auth login
+```
+
+For the web UI (needs Node 20.19+):
+
+```shell
+cd web
+npm install
+npm run dev
 ```
