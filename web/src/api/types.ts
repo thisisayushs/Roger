@@ -48,15 +48,6 @@ export interface Flight {
   highlight?: string
 }
 
-export interface Booking {
-  /** Booking reference, e.g. "R7KQ2M". */
-  reference: string
-  status: 'held' | 'confirmed'
-  flight: Flight
-  /** e.g. "Window, 31A". Seat selection happens in the dialogue. */
-  seat?: string
-}
-
 /** Something the user did in the UI instead of typing, sent along with a message. */
 export type UserAction = { type: 'select_flight'; flightId: string }
 
@@ -73,8 +64,6 @@ export interface ChatResponse {
   reply: string
   /** Flights to show under the reply, best first. */
   flights?: Flight[]
-  /** Set once a booking has been made or held. */
-  booking?: Booking
   /** Short things the user might say next, shown as hints in the input. */
   suggestions?: string[]
 }

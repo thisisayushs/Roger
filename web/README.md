@@ -4,7 +4,7 @@ The web front end for Roger, the flight assistant. React 19, TypeScript, Tailwin
 
 The conversation with Roger is the whole interface: a single "Where to?" field, then a chat where Roger
 replies with text and, when it has them, flight options you can open and book. Everything else (seats,
-confirmations, changes) happens in the dialogue.
+confirmations, follow-ups) happens in the dialogue.
 
 ## Run it
 
@@ -34,7 +34,7 @@ src/
     httpClient.ts POST {base}/chat
     mockClient.ts placeholder dialogue for UI work, not the dialogue system
   hooks/        useConversation (transcript, session, retries), useCyclingHint
-  components/   Hero, ChatView, FlightCard, FlightTimes, Confirmation, PromptField, StatusLine, View
+  components/   Hero, ChatView, FlightCard, FlightTimes, PromptField, StatusLine, View
   lib/format.ts time, duration and money formatting
   index.css     Tailwind theme tokens and the few custom utilities
 ```
@@ -59,7 +59,6 @@ structured data to render. See `src/api/types.ts` for the full types.
   "sessionId": "b1f…",
   "reply": "Three good ways to Tokyo on Sat, Dec 5.",
   "flights": [ /* Flight[], best first */ ],
-  "booking": { /* Booking, once one is made or held */ },
   "suggestions": ["Something earlier", "Only direct flights"]
 }
 ```
@@ -67,4 +66,5 @@ structured data to render. See `src/api/types.ts` for the full types.
 - Flight times are ISO 8601 local times with offset (`2026-12-05T11:00:00-08:00`); the UI shows them as
   written, in each airport's local time.
 - `suggestions` become the example prompts cycling in the input.
-- When a `booking` arrives, the UI shows the confirmation screen.
+- Confirmations live in `reply`: Roger confirms a booking in the conversation, often with a follow-up
+  question (mixed initiative), so the UI has no separate confirmation screen.

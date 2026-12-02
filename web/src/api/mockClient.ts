@@ -8,7 +8,7 @@
  * dialogue system and should never grow into one.
  */
 import { duration, localDay, money } from '../lib/format'
-import type { Airport, Booking, ChatRequest, ChatResponse, Flight, RogerClient } from './types'
+import type { Airport, ChatRequest, ChatResponse, Flight, RogerClient } from './types'
 
 const ORIGIN: Airport = { code: 'SFO', city: 'San Francisco' }
 /** Hours from UTC at the origin (Pacific time in winter). */
@@ -131,7 +131,7 @@ const SEATS = {
 
 const SEARCH_SUGGESTIONS = ['Something earlier', 'Only direct flights', 'A short stop in Zurich', 'Make it Lisbon instead']
 
-type Stage = 'search' | 'seat' | 'confirm'
+type Stage = 'search' | 'seat' | 'confirm' | 'jetlag'
 
 interface Session {
   destination?: DestinationKey
@@ -322,7 +322,7 @@ function turn(session: Session, request: ChatRequest): Omit<ChatResponse, 'sessi
 
   if (session.stage === 'seat' && session.pending) {
     const seat = /window/.test(t) ? SEATS.window : /aisle/.test(t) ? SEATS.aisle : SEATS.any
-    session.seat = seat.label
+    session.seat = seat.spoken
     session.stage = 'confirm'
     const f = session.pending
     return {
@@ -333,14 +333,34 @@ function turn(session: Session, request: ChatRequest): Omit<ChatResponse, 'sessi
 
   if (session.stage === 'confirm' && session.pending) {
     if (/^(y|yes|yeah|yep|sure|ok|okay|book|confirm|do it|please)/.test(t)) {
-      const booking: Booking = { reference: reference(), status: 'held', flight: session.pending, seat: session.seat }
-      session.stage = 'search'
+      // Roger confirms in the dialogue and takes the initiative with a follow-up
+      const f = session.pending
+      session.stage = 'jetlag'
       session.pending = undefined
-      return { reply: `Done. It's held for 24 hours under ${booking.reference}.`, booking }
+      return {
+        reply:
+          `Done, you're booked on ${f.airline} ${f.flightNumber} to ${f.destination.city}, ` +
+          `${session.seat ?? 'seat to be assigned'}. Your reference is ${reference()}.\n\n` +
+          `${f.destination.city} is a big time change. Want me to plan your sleep for the days before you fly?`,
+        suggestions: ['Yes, plan my sleep', 'No thanks'],
+      }
     }
     session.stage = 'search'
     session.pending = undefined
     return { reply: "No problem, nothing's booked. The options are still above.", suggestions: SEARCH_SUGGESTIONS }
+  }
+
+  if (session.stage === 'jetlag') {
+    session.stage = 'search'
+    if (/^(y|yes|yeah|yep|sure|ok|okay|please|plan)/.test(t)) {
+      return {
+        reply: "Sleep planning isn't part of this mock yet. The real Roger will build it from your flight times.",
+        suggestions: SEARCH_SUGGESTIONS,
+      }
+    }
+    if (/^(n|no|nope|not now)/.test(t)) {
+      return { reply: 'All set then. Anything else for this trip?', suggestions: SEARCH_SUGGESTIONS }
+    }
   }
 
   const picked = pickByWords(text, session.shown)

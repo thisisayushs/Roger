@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { Booking, ChatRequest, Flight, RogerClient, UserAction } from '../api/types'
+import type { ChatRequest, Flight, RogerClient, UserAction } from '../api/types'
 
 export type Turn =
   | { id: string; role: 'user'; text: string }
@@ -17,8 +17,6 @@ export interface Conversation {
   turns: Turn[]
   busy: boolean
   suggestions: string[]
-  /** The latest booking Roger made, until the conversation is reset. */
-  booking: Booking | undefined
   send: (message: string, action?: UserAction) => void
   retry: (turnId: string) => void
   reset: () => void
@@ -30,7 +28,6 @@ const newId = () => crypto.randomUUID()
 export function useConversation(client: RogerClient): Conversation {
   const [turns, setTurns] = useState<Turn[]>([])
   const [suggestions, setSuggestions] = useState<string[]>([])
-  const [booking, setBooking] = useState<Booking>()
   const sessionId = useRef<string | undefined>(undefined)
   const inFlight = useRef<AbortController | null>(null)
 
@@ -49,7 +46,6 @@ export function useConversation(client: RogerClient): Conversation {
           ),
         )
         setSuggestions(response.suggestions ?? [])
-        if (response.booking) setBooking(response.booking)
       } catch (error) {
         if (controller.signal.aborted) return
         console.error('Roger request failed', error)
@@ -89,10 +85,9 @@ export function useConversation(client: RogerClient): Conversation {
     sessionId.current = undefined
     setTurns([])
     setSuggestions([])
-    setBooking(undefined)
   }, [])
 
   useEffect(() => () => inFlight.current?.abort(), [])
 
-  return { turns, busy, suggestions, booking, send, retry, reset }
+  return { turns, busy, suggestions, send, retry, reset }
 }
