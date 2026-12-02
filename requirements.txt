@@ -1,0 +1,21 @@
+# Matches the HMD-Lab course stack
+torch==2.8.0
+transformers==4.57.0
+accelerate==1.10.1
+huggingface_hub[cli]
+# Project
+pyyaml
+gradio
+dateparser
+rank-bm25
+sentence-transformers
+faiss-cpu
+smolagents[toolkit,transformers]==1.26.0
+# Evaluation
+scikit-learn
+evaluate
+bert-score
+rouge-score
+sacrebleu
+krippendorff
+pytest

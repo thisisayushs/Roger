@@ -1,0 +1,28 @@
+# Default pipeline configuration. Each experiment copies this file and changes one key.
+model: Qwen/Qwen3-4B-Instruct-2507
+generation:
+  max_new_tokens: 512
+  temperature: 0.0
+
+splitter: llm            # none | llm | joint
+nlu:
+  prompting: few_shot    # zero_shot | few_shot | two_stage
+  k_shots: 3
+  context: last_system_turn  # utterance | last_system_turn | state | n_exchanges
+  n_exchanges: 2
+  output: json_retry     # json | json_retry | constrained
+normalization: python    # llm | python
+dst: rules               # rules | llm | hybrid_ops
+dm: rules                # rules | llm | hybrid
+nlg:
+  strategy: hybrid       # template | llm | hybrid
+  mixed_initiative: true
+  grounding: true
+retrieval:
+  method: dense          # bm25 | dense | hybrid
+  embedder: sentence-transformers/all-MiniLM-L6-v2
+  chunk_size: 400
+  k: 3
+  airport_filter: true
+history_qa: text_to_sql  # text_to_sql | tools | code_agent
+jetlag: rules            # llm | rules
