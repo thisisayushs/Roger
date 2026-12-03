@@ -21,8 +21,9 @@ Evanhoe, *Conversations with Things*, ch. 3 (personality) and ch. 4 (prompts and
   trims only whole exchanges. The model wrapper caches every generation (SQLite) and serialises GPU use
   so the web server can share one model.
 - `docs/persona.md`: Roger's personality, worked through the six-step framework of *Conversations with
-  Things* ch. 3: an experienced airline ticket agent; straightforward, calm, precise; explicit
-  confirmation before anything that costs money; at most three options at a time (ch. 4, "Limit Lists").
+  Things* ch. 3: the friend who always finds the good flights; easygoing, on it, honest; texting tone;
+  explicit confirmation before anything that costs money; at most three options at a time (ch. 4,
+  "Limit Lists").
 - `baselines/one_prompt.py`: the OrderBot idea applied to Roger. One system prompt holds the persona, the
   booking steps and a "menu" of 17 flights (`data/baseline/flights.json`, Dec 11–27 2026). It has no
   database or state: when it "books", the model invents the reference. This is deliberately the
@@ -42,5 +43,10 @@ Evanhoe, *Conversations with Things*, ch. 3 (personality) and ch. 4 (prompts and
 - Significance by paired bootstrap (10,000 samples), because 120 test messages is small and a few points
   of difference can be luck.
 - Few-shot examples come from a separate pool, never from the test set.
+- Persona revised the same day on Ayush's feedback: Roger should feel like texting a friend, not a
+  generic flight assistant. The first draft (an "experienced airline ticket agent": straightforward,
+  calm, precise) became "the friend who always finds the good flights", with a casual texting tone and
+  a bit more personality. Being casual never relaxes accuracy on times, dates and prices, or the yes/no
+  confirmation before booking. The baseline prompt and greeting were updated to match.
 
 **Results.** Pending: the experiment and the baseline need a run on the Azure VM.

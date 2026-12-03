@@ -374,7 +374,7 @@ function turn(session: Session, request: ChatRequest): Omit<ChatResponse, 'sessi
 
   if (!session.destination) {
     return {
-      reply: "Happy to help. Where would you like to fly?",
+      reply: "Sure thing. Where are you off to?",
       suggestions: ['London this weekend', 'Tokyo, landing in the morning', 'Rome, no red-eyes'],
     }
   }
