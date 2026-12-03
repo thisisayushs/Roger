@@ -51,3 +51,29 @@ cd web
 npm install
 npm run dev
 ```
+
+## Running Roger on the VM
+
+Start the backend (loads Qwen on the first message):
+
+```shell
+python -m app.server            # serves http://localhost:8000/api
+```
+
+Point the UI at it with `web/.env.local` containing `VITE_API_BASE_URL=http://localhost:8000/api`, then
+run `npm run dev` in `web/`. In VS Code Remote-SSH, forward ports 5173 and 8000 and open
+http://localhost:5173 on your laptop.
+
+Today the backend answers with the one-prompt baseline (`baselines/one_prompt.py`, notebook 1). The
+modular pipeline replaces it notebook by notebook.
+
+## Experiments
+
+```shell
+python -m eval.intent_experiment          # notebook 1: zero/one/few-shot intent classification
+python -m eval.generate_utterances        # notebook 1: LLM-generated test candidates (reviewed by hand)
+pytest                                    # unit tests, no GPU needed
+```
+
+Results land in `experiments/results/` (raw outputs, not committed) and `experiments/reports/` (Markdown
+summaries, committed). Decisions and findings are logged in [JOURNAL.md](JOURNAL.md).

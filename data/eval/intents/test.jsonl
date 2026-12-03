@@ -1,0 +1,120 @@
+{"text": "I need a flight from Milan to Zurich next Friday", "label": "search_flights"}
+{"text": "any flights to London on the 11th?", "label": "search_flights"}
+{"text": "what's the cheapest way to get from Venice to Barcelona in December", "label": "search_flights"}
+{"text": "Show me direct flights Rome to Paris tomorrow morning", "label": "search_flights"}
+{"text": "two of us want to go to new york before christmas", "label": "search_flights"}
+{"text": "Can you check flights Verona to Munich on Sunday?", "label": "search_flights"}
+{"text": "looking for a business class seat to Tokyo in January", "label": "search_flights"}
+{"text": "i wanna fly to lisbon this weekend, whats available", "label": "search_flights"}
+{"text": "Book the second one please", "label": "book_flight"}
+{"text": "I'll take LG 1359", "label": "book_flight"}
+{"text": "the 8:40 flight works for me, book it", "label": "book_flight"}
+{"text": "Go with the cheapest option", "label": "book_flight"}
+{"text": "Reserve that morning flight for Maria Bianchi", "label": "book_flight"}
+{"text": "Let's do the first one", "label": "book_flight"}
+{"text": "book me on the direct one", "label": "book_flight"}
+{"text": "ok put me on the flight at 16:30", "label": "book_flight"}
+{"text": "I need to change my Zurich flight to Saturday", "label": "modify_booking"}
+{"text": "Can I move booking K7P2QX to a later time?", "label": "modify_booking"}
+{"text": "Switch my flight to New York to business class", "label": "modify_booking"}
+{"text": "I want to change the date of my trip to London", "label": "modify_booking"}
+{"text": "Is it possible to fly out a day earlier on my booking?", "label": "modify_booking"}
+{"text": "please rebook my return flight to the 14th", "label": "modify_booking"}
+{"text": "change the passenger name on my booking", "label": "modify_booking"}
+{"text": "can my flight to Paris leave in the evening instead", "label": "modify_booking"}
+{"text": "Cancel my flight to Zurich", "label": "cancel_booking"}
+{"text": "I won't be travelling anymore, please cancel booking 4XR9TL", "label": "cancel_booking"}
+{"text": "cancel the New York trip", "label": "cancel_booking"}
+{"text": "I need to cancel my reservation", "label": "cancel_booking"}
+{"text": "drop my return flight please", "label": "cancel_booking"}
+{"text": "Can you cancel everything I have booked for December?", "label": "cancel_booking"}
+{"text": "get rid of the London booking", "label": "cancel_booking"}
+{"text": "I'd like to cancel, something came up", "label": "cancel_booking"}
+{"text": "What flights do I have coming up?", "label": "list_bookings"}
+{"text": "Show me my bookings", "label": "list_bookings"}
+{"text": "when is my next flight", "label": "list_bookings"}
+{"text": "Do I have anything booked for January?", "label": "list_bookings"}
+{"text": "list my upcoming trips", "label": "list_bookings"}
+{"text": "what time does my flight to Zurich leave?", "label": "list_bookings"}
+{"text": "Which reservations are under my name?", "label": "list_bookings"}
+{"text": "remind me what I booked", "label": "list_bookings"}
+{"text": "How many new cities did I visit last year?", "label": "history_question"}
+{"text": "How much did I spend on flights in 2025?", "label": "history_question"}
+{"text": "Which airline have I flown with the most?", "label": "history_question"}
+{"text": "What was my longest flight ever?", "label": "history_question"}
+{"text": "how many times have I been to London", "label": "history_question"}
+{"text": "Where did I travel last summer?", "label": "history_question"}
+{"text": "how many km did I fly this year", "label": "history_question"}
+{"text": "Which country have I visited most often?", "label": "history_question"}
+{"text": "Where's the Lindt boutique at Zurich Airport?", "label": "airport_info"}
+{"text": "Is there a lounge in terminal 1 at Malpensa?", "label": "airport_info"}
+{"text": "How do I get from Heathrow to central London?", "label": "airport_info"}
+{"text": "Are there showers at Frankfurt airport?", "label": "airport_info"}
+{"text": "what restaurants are open late at Venice airport", "label": "airport_info"}
+{"text": "where can I charge my phone at JFK", "label": "airport_info"}
+{"text": "Is there a pharmacy at Munich airport?", "label": "airport_info"}
+{"text": "how long does security take at Fiumicino usually", "label": "airport_info"}
+{"text": "Help me avoid jet lag on my New York trip", "label": "jetlag_plan"}
+{"text": "How should I adjust my sleep before flying to Tokyo?", "label": "jetlag_plan"}
+{"text": "I always get jet lag going east, any plan?", "label": "jetlag_plan"}
+{"text": "Make me a sleep schedule for the days before my flight", "label": "jetlag_plan"}
+{"text": "when should I go to bed this week so I'm fine in Singapore", "label": "jetlag_plan"}
+{"text": "can you help me beat jet lag", "label": "jetlag_plan"}
+{"text": "What time should I sleep before my long haul flight?", "label": "jetlag_plan"}
+{"text": "I'm flying to San Francisco on Monday, how do I prepare my body clock?", "label": "jetlag_plan"}
+{"text": "Yes", "label": "affirm"}
+{"text": "yes please, go ahead", "label": "affirm"}
+{"text": "Sounds good", "label": "affirm"}
+{"text": "Correct", "label": "affirm"}
+{"text": "sure, book it", "label": "affirm"}
+{"text": "that's right", "label": "affirm"}
+{"text": "Yep", "label": "affirm"}
+{"text": "Absolutely, do it", "label": "affirm"}
+{"text": "No", "label": "deny"}
+{"text": "no, that's not right", "label": "deny"}
+{"text": "Nope", "label": "deny"}
+{"text": "Don't book it", "label": "deny"}
+{"text": "not that one", "label": "deny"}
+{"text": "No thanks", "label": "deny"}
+{"text": "wait, no", "label": "deny"}
+{"text": "That's wrong", "label": "deny"}
+{"text": "Hi", "label": "greeting"}
+{"text": "Hello Roger", "label": "greeting"}
+{"text": "Good morning!", "label": "greeting"}
+{"text": "hey there", "label": "greeting"}
+{"text": "Hi, how are you?", "label": "greeting"}
+{"text": "Hello?", "label": "greeting"}
+{"text": "good evening", "label": "greeting"}
+{"text": "Hey Roger, hope you're well", "label": "greeting"}
+{"text": "Bye", "label": "goodbye"}
+{"text": "That's all, goodbye", "label": "goodbye"}
+{"text": "see you", "label": "goodbye"}
+{"text": "Thanks, bye!", "label": "goodbye"}
+{"text": "I'm done for now", "label": "goodbye"}
+{"text": "Have a nice day, bye", "label": "goodbye"}
+{"text": "ciao", "label": "goodbye"}
+{"text": "talk later", "label": "goodbye"}
+{"text": "Thank you", "label": "thanks"}
+{"text": "thanks a lot", "label": "thanks"}
+{"text": "Great, thanks!", "label": "thanks"}
+{"text": "Cheers", "label": "thanks"}
+{"text": "thank you so much for the help", "label": "thanks"}
+{"text": "much appreciated", "label": "thanks"}
+{"text": "thx", "label": "thanks"}
+{"text": "Perfect, thank you", "label": "thanks"}
+{"text": "What can you do?", "label": "ask_capabilities"}
+{"text": "how can you help me", "label": "ask_capabilities"}
+{"text": "What are you able to do for me?", "label": "ask_capabilities"}
+{"text": "Can you book hotels too?", "label": "ask_capabilities"}
+{"text": "what kind of questions can I ask you", "label": "ask_capabilities"}
+{"text": "help", "label": "ask_capabilities"}
+{"text": "What are your features?", "label": "ask_capabilities"}
+{"text": "Who are you and what do you do?", "label": "ask_capabilities"}
+{"text": "What's the weather in Rome tomorrow?", "label": "out_of_domain"}
+{"text": "Tell me a joke", "label": "out_of_domain"}
+{"text": "Who won the football match yesterday?", "label": "out_of_domain"}
+{"text": "Can you recommend a good restaurant in Milan?", "label": "out_of_domain"}
+{"text": "what is 17 times 23", "label": "out_of_domain"}
+{"text": "Write me a poem about the sea", "label": "out_of_domain"}
+{"text": "How do I cook carbonara?", "label": "out_of_domain"}
+{"text": "What's the capital of Australia?", "label": "out_of_domain"}
