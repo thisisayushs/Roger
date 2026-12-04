@@ -1,0 +1,450 @@
+[
+ {
+  "id": "mr1362-2026-12-11",
+  "airline": "Meridian",
+  "flightNumber": "MR 1362",
+  "aircraft": "Airbus A320neo",
+  "origin": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "destination": {
+   "code": "ZRH",
+   "city": "Zurich"
+  },
+  "departure": "2026-12-11T08:40:00+01:00",
+  "arrival": "2026-12-11T09:30:00+01:00",
+  "durationMinutes": 50,
+  "layovers": [],
+  "fare": {
+   "amount": 66.42,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "lg1359-2026-12-11",
+  "airline": "Lagoon Airways",
+  "flightNumber": "LG 1359",
+  "aircraft": "Airbus A220-300",
+  "origin": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "destination": {
+   "code": "ZRH",
+   "city": "Zurich"
+  },
+  "departure": "2026-12-11T16:30:00+01:00",
+  "arrival": "2026-12-11T17:20:00+01:00",
+  "durationMinutes": 50,
+  "layovers": [],
+  "fare": {
+   "amount": 71.14,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "al1352-2026-12-11",
+  "airline": "Alpina Air",
+  "flightNumber": "AL 1352",
+  "aircraft": "Airbus A220-300",
+  "origin": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "destination": {
+   "code": "ZRH",
+   "city": "Zurich"
+  },
+  "departure": "2026-12-11T08:05:00+01:00",
+  "arrival": "2026-12-11T08:55:00+01:00",
+  "durationMinutes": 50,
+  "layovers": [],
+  "fare": {
+   "amount": 94.88,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "al1901-2026-12-13",
+  "airline": "Alpina Air",
+  "flightNumber": "AL 1901",
+  "aircraft": "Airbus A220-300",
+  "origin": {
+   "code": "ZRH",
+   "city": "Zurich"
+  },
+  "destination": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "departure": "2026-12-13T17:50:00+01:00",
+  "arrival": "2026-12-13T18:40:00+01:00",
+  "durationMinutes": 50,
+  "layovers": [],
+  "fare": {
+   "amount": 70.25,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "lg1907-2026-12-13",
+  "airline": "Lagoon Airways",
+  "flightNumber": "LG 1907",
+  "aircraft": "Airbus A321neo",
+  "origin": {
+   "code": "ZRH",
+   "city": "Zurich"
+  },
+  "destination": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "departure": "2026-12-13T19:10:00+01:00",
+  "arrival": "2026-12-13T20:00:00+01:00",
+  "durationMinutes": 50,
+  "layovers": [],
+  "fare": {
+   "amount": 74.68,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "sk1631-2026-12-13",
+  "airline": "Skyline Atlantic",
+  "flightNumber": "SK 1631",
+  "aircraft": "Airbus A220-300",
+  "origin": {
+   "code": "ZRH",
+   "city": "Zurich"
+  },
+  "destination": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "departure": "2026-12-13T11:40:00+01:00",
+  "arrival": "2026-12-13T12:30:00+01:00",
+  "durationMinutes": 50,
+  "layovers": [],
+  "fare": {
+   "amount": 77.42,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "sk1341-2026-12-11",
+  "airline": "Skyline Atlantic",
+  "flightNumber": "SK 1341",
+  "aircraft": "Airbus A321neo",
+  "origin": {
+   "code": "VCE",
+   "city": "Venice"
+  },
+  "destination": {
+   "code": "LHR",
+   "city": "London"
+  },
+  "departure": "2026-12-11T07:55:00+01:00",
+  "arrival": "2026-12-11T09:00:00+00:00",
+  "durationMinutes": 125,
+  "layovers": [],
+  "fare": {
+   "amount": 189.68,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "lg1684-2026-12-11",
+  "airline": "Lagoon Airways",
+  "flightNumber": "LG 1684",
+  "aircraft": "Airbus A220-300",
+  "origin": {
+   "code": "VCE",
+   "city": "Venice"
+  },
+  "destination": {
+   "code": "LHR",
+   "city": "London"
+  },
+  "departure": "2026-12-11T16:10:00+01:00",
+  "arrival": "2026-12-11T17:15:00+00:00",
+  "durationMinutes": 125,
+  "layovers": [],
+  "fare": {
+   "amount": 256.3,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "nw1026-2026-12-14",
+  "airline": "Nordwind",
+  "flightNumber": "NW 1026",
+  "aircraft": "Airbus A321neo",
+  "origin": {
+   "code": "LHR",
+   "city": "London"
+  },
+  "destination": {
+   "code": "VCE",
+   "city": "Venice"
+  },
+  "departure": "2026-12-14T20:20:00+00:00",
+  "arrival": "2026-12-14T23:25:00+01:00",
+  "durationMinutes": 125,
+  "layovers": [],
+  "fare": {
+   "amount": 209.83,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "nw1024-2026-12-14",
+  "airline": "Nordwind",
+  "flightNumber": "NW 1024",
+  "aircraft": "Airbus A220-300",
+  "origin": {
+   "code": "LHR",
+   "city": "London"
+  },
+  "destination": {
+   "code": "VCE",
+   "city": "Venice"
+  },
+  "departure": "2026-12-14T20:00:00+00:00",
+  "arrival": "2026-12-14T23:05:00+01:00",
+  "durationMinutes": 125,
+  "layovers": [],
+  "fare": {
+   "amount": 256.29,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "lg1770-2026-12-12",
+  "airline": "Lagoon Airways",
+  "flightNumber": "LG 1770",
+  "aircraft": "Airbus A321neo",
+  "origin": {
+   "code": "VRN",
+   "city": "Verona"
+  },
+  "destination": {
+   "code": "CDG",
+   "city": "Paris"
+  },
+  "departure": "2026-12-12T10:45:00+01:00",
+  "arrival": "2026-12-12T14:35:00+01:00",
+  "durationMinutes": 230,
+  "layovers": [
+   {
+    "airport": {
+     "code": "AMS",
+     "city": "Amsterdam"
+    },
+    "minutes": 60
+   }
+  ],
+  "fare": {
+   "amount": 217.33,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "lg456-2026-12-15",
+  "airline": "Lagoon Airways",
+  "flightNumber": "LG 456",
+  "aircraft": "Airbus A320neo",
+  "origin": {
+   "code": "CDG",
+   "city": "Paris"
+  },
+  "destination": {
+   "code": "VRN",
+   "city": "Verona"
+  },
+  "departure": "2026-12-15T07:10:00+01:00",
+  "arrival": "2026-12-15T08:40:00+01:00",
+  "durationMinutes": 90,
+  "layovers": [],
+  "fare": {
+   "amount": 145.82,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "mr373-2026-12-15",
+  "airline": "Meridian",
+  "flightNumber": "MR 373",
+  "aircraft": "Embraer E190",
+  "origin": {
+   "code": "CDG",
+   "city": "Paris"
+  },
+  "destination": {
+   "code": "VRN",
+   "city": "Verona"
+  },
+  "departure": "2026-12-15T18:55:00+01:00",
+  "arrival": "2026-12-15T20:25:00+01:00",
+  "durationMinutes": 90,
+  "layovers": [],
+  "fare": {
+   "amount": 159.31,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ },
+ {
+  "id": "al469-2026-12-15",
+  "airline": "Alpina Air",
+  "flightNumber": "AL 469",
+  "aircraft": "Boeing 787-9",
+  "origin": {
+   "code": "CDG",
+   "city": "Paris"
+  },
+  "destination": {
+   "code": "VRN",
+   "city": "Verona"
+  },
+  "departure": "2026-12-15T15:20:00+01:00",
+  "arrival": "2026-12-15T20:40:00+01:00",
+  "durationMinutes": 320,
+  "layovers": [
+   {
+    "airport": {
+     "code": "AMS",
+     "city": "Amsterdam"
+    },
+    "minutes": 150
+   }
+  ],
+  "fare": {
+   "amount": 165.97,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag, 1 checked bag"
+ },
+ {
+  "id": "mr1320-2026-12-18",
+  "airline": "Meridian",
+  "flightNumber": "MR 1320",
+  "aircraft": "Boeing 787-9",
+  "origin": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "destination": {
+   "code": "JFK",
+   "city": "New York"
+  },
+  "departure": "2026-12-18T13:10:00+01:00",
+  "arrival": "2026-12-18T17:55:00-05:00",
+  "durationMinutes": 645,
+  "layovers": [
+   {
+    "airport": {
+     "code": "FRA",
+     "city": "Frankfurt"
+    },
+    "minutes": 60
+   }
+  ],
+  "fare": {
+   "amount": 673.7,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag, 1 checked bag"
+ },
+ {
+  "id": "sk741-2026-12-27",
+  "airline": "Skyline Atlantic",
+  "flightNumber": "SK 741",
+  "aircraft": "Boeing 787-9",
+  "origin": {
+   "code": "JFK",
+   "city": "New York"
+  },
+  "destination": {
+   "code": "MXP",
+   "city": "Milan"
+  },
+  "departure": "2026-12-27T08:15:00-05:00",
+  "arrival": "2026-12-28T00:40:00+01:00",
+  "durationMinutes": 625,
+  "layovers": [
+   {
+    "airport": {
+     "code": "LHR",
+     "city": "London"
+    },
+    "minutes": 60
+   }
+  ],
+  "fare": {
+   "amount": 694.6,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag, 1 checked bag"
+ },
+ {
+  "id": "lg1663-2026-12-19",
+  "airline": "Lagoon Airways",
+  "flightNumber": "LG 1663",
+  "aircraft": "Airbus A320neo",
+  "origin": {
+   "code": "VCE",
+   "city": "Venice"
+  },
+  "destination": {
+   "code": "BCN",
+   "city": "Barcelona"
+  },
+  "departure": "2026-12-19T13:10:00+01:00",
+  "arrival": "2026-12-19T18:10:00+01:00",
+  "durationMinutes": 300,
+  "layovers": [
+   {
+    "airport": {
+     "code": "ZRH",
+     "city": "Zurich"
+    },
+    "minutes": 135
+   }
+  ],
+  "fare": {
+   "amount": 182.37,
+   "currency": "EUR"
+  },
+  "cabin": "Economy",
+  "baggage": "1 cabin bag"
+ }
+]

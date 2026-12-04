@@ -1,0 +1,15 @@
+{"text": "Find me a flight from Venice to Paris on Friday", "label": "search_flights"}
+{"text": "I'll take the 10:20 one", "label": "book_flight"}
+{"text": "Can I move my Lisbon flight to Tuesday?", "label": "modify_booking"}
+{"text": "Please cancel my booking to Berlin", "label": "cancel_booking"}
+{"text": "What trips do I have booked?", "label": "list_bookings"}
+{"text": "How many flights did I take in 2025?", "label": "history_question"}
+{"text": "Is there free wifi at Amsterdam airport?", "label": "airport_info"}
+{"text": "How can I avoid jet lag when flying to Dubai?", "label": "jetlag_plan"}
+{"text": "Yes, that's correct", "label": "affirm"}
+{"text": "No, that's not what I want", "label": "deny"}
+{"text": "Hello there", "label": "greeting"}
+{"text": "Goodbye for now", "label": "goodbye"}
+{"text": "Thanks for your help", "label": "thanks"}
+{"text": "What can I ask you?", "label": "ask_capabilities"}
+{"text": "What's a good movie to watch tonight?", "label": "out_of_domain"}

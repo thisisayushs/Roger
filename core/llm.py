@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 import sqlite3
+import threading
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -40,7 +41,9 @@ class GenerationCache:
     def __init__(self, path: str | Path = ".cache/llm.sqlite"):
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        self._db = sqlite3.connect(self.path)
+        # The web server answers requests from a thread pool, so share one connection safely.
+        self._db = sqlite3.connect(self.path, check_same_thread=False)
+        self._lock = threading.Lock()
         self._db.execute("CREATE TABLE IF NOT EXISTS gen (key TEXT PRIMARY KEY, output TEXT)")
 
     @staticmethod
@@ -49,12 +52,14 @@ class GenerationCache:
         return hashlib.sha256(blob.encode()).hexdigest()
 
     def get(self, key: str) -> str | None:
-        row = self._db.execute("SELECT output FROM gen WHERE key = ?", (key,)).fetchone()
+        with self._lock:
+            row = self._db.execute("SELECT output FROM gen WHERE key = ?", (key,)).fetchone()
         return row[0] if row else None
 
     def put(self, key: str, output: str) -> None:
-        self._db.execute("INSERT OR REPLACE INTO gen VALUES (?, ?)", (key, output))
-        self._db.commit()
+        with self._lock:
+            self._db.execute("INSERT OR REPLACE INTO gen VALUES (?, ?)", (key, output))
+            self._db.commit()
 
 
 @dataclass
@@ -62,10 +67,12 @@ class LLM:
     model_name: str = DEFAULT_MODEL
     device: str | None = None
     cache: GenerationCache | None = field(default_factory=GenerationCache)
+    default_config: GenerationConfig = field(default_factory=GenerationConfig)
 
     def __post_init__(self) -> None:
         self._model = None
         self._tokenizer = None
+        self._gpu_lock = threading.Lock()  # one generation at a time on the GPU
 
     def _load(self) -> None:
         if self._model is not None:
@@ -81,12 +88,19 @@ class LLM:
 
     def chat(self, messages: list[dict[str, str]], config: GenerationConfig | None = None) -> str:
         """Generate a reply for a list of chat messages (system/user/assistant)."""
-        config = config or GenerationConfig()
+        config = config or self.default_config
         params = config.as_kwargs()
         key = GenerationCache.key(self.model_name, messages, params)
         if self.cache and (hit := self.cache.get(key)) is not None:
             return hit
 
+        with self._gpu_lock:
+            reply = self._generate(messages, params)
+        if self.cache:
+            self.cache.put(key, reply)
+        return reply
+
+    def _generate(self, messages: list[dict[str, str]], params: dict[str, Any]) -> str:
         self._load()
         import torch
 
@@ -97,11 +111,7 @@ class LLM:
         with torch.no_grad():
             out = self._model.generate(**inputs, **params).cpu()
         new_tokens = out[0][len(inputs.input_ids[0]) :].tolist()
-        reply = self._tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
-
-        if self.cache:
-            self.cache.put(key, reply)
-        return reply
+        return self._tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
 
     def chat_json(
         self,
@@ -130,6 +140,34 @@ class LLM:
                 ]
                 reply = self.chat(repair, config)
         raise AssertionError("unreachable")
+
+
+def build_chat(
+    system: str,
+    history: list[dict[str, str]],
+    user_message: str,
+    n_exchanges: int | None = None,
+) -> list[dict[str, str]]:
+    """Assemble the messages for one model call.
+
+    Fixes two problems in the course's `prepare_text` / `main.py` (notebook 1):
+
+    1. `messages[-n_exchanges * 2:]` slices the whole list, so after `n_exchanges`
+       turns the system prompt (the bot's instructions) silently falls out of the window.
+       Here the system prompt is always first and only whole user/assistant exchanges
+       are trimmed.
+    2. `main.py` stores the model's replies with role "system". Here replies keep the
+       role "assistant", so the model sees who said what.
+    """
+    for m in history:
+        if m.get("role") not in {"user", "assistant"}:
+            raise ValueError(f"history may only hold user/assistant turns, got {m.get('role')!r}")
+    turns = list(history)
+    if n_exchanges is not None:
+        turns = turns[-2 * n_exchanges :] if n_exchanges > 0 else []
+        if turns and turns[0]["role"] == "assistant":
+            turns = turns[1:]  # never start the window halfway through an exchange
+    return [{"role": "system", "content": system}, *turns, {"role": "user", "content": user_message}]
 
 
 _FENCE = re.compile(r"```(?:json)?\s*(.*?)```", re.DOTALL)
